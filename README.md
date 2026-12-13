@@ -80,3 +80,7 @@ npm install
 | `npm run build` | Build production assets into `dist/` (verified with `vite build`). |
 | `npm run preview` | Preview the built `dist/` bundle locally. |
 | `npm run lint` | Run ESLint across JS/JSX files. |
+
+## License
+
+MIT License — see [LICENSE](LICENSE).
